@@ -15,9 +15,11 @@ public class SimpleSketch extends PApplet {
 
     @Override
     public void draw() {
+        fill(250, 240, 230);
+        circle(300, 200, 100);
     }
 
     public static void main(String[] args) {
-        PApplet.main(de.codevibe.shapes.ShapesSketch.class);
+        PApplet.main(SimpleSketch.class);
     }
 }
